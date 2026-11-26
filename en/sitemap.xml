@@ -3,6 +3,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kin-design.is-cool.dev/tags/game-dev/</loc>
+    <lastmod>2026-11-26T18:15:56+02:00</lastmod>
+  </url><url>
+    <loc>https://kin-design.is-cool.dev/tags/koz/</loc>
+    <lastmod>2026-11-26T18:15:56+02:00</lastmod>
+  </url><url>
+    <loc>https://kin-design.is-cool.dev/posts/</loc>
+    <lastmod>2026-11-26T18:15:56+02:00</lastmod>
+  </url><url>
+    <loc>https://kin-design.is-cool.dev/tags/</loc>
+    <lastmod>2026-11-26T18:15:56+02:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://kin-design.is-cool.dev/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="bg"
+                href="https://kin-design.is-cool.dev/bg/tags/"
+                />
+  </url><url>
+    <loc>https://kin-design.is-cool.dev/tags/update/</loc>
+    <lastmod>2026-11-26T18:15:56+02:00</lastmod>
+  </url><url>
+    <loc>https://kin-design.is-cool.dev/posts/koz-update-1.0.0/</loc>
+    <lastmod>2026-11-26T18:15:56+02:00</lastmod>
+  </url><url>
     <loc>https://kin-design.is-cool.dev/</loc>
     <lastmod>2026-11-11T15:27:44+02:00</lastmod>
     <xhtml:link
@@ -22,30 +50,8 @@
     <loc>https://kin-design.is-cool.dev/posts/cartographer-of-your-path-article/</loc>
     <lastmod>2026-11-11T07:28:43+02:00</lastmod>
   </url><url>
-    <loc>https://kin-design.is-cool.dev/posts/</loc>
-    <lastmod>2026-11-11T07:28:43+02:00</lastmod>
-  </url><url>
-    <loc>https://kin-design.is-cool.dev/tags/</loc>
-    <lastmod>2026-11-11T07:28:43+02:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://kin-design.is-cool.dev/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="bg"
-                href="https://kin-design.is-cool.dev/bg/tags/"
-                />
-  </url><url>
     <loc>https://kin-design.is-cool.dev/tags/thoughts/</loc>
     <lastmod>2026-11-11T07:28:43+02:00</lastmod>
-  </url><url>
-    <loc>https://kin-design.is-cool.dev/tags/game-dev/</loc>
-    <lastmod>2026-10-30T08:53:38+02:00</lastmod>
-  </url><url>
-    <loc>https://kin-design.is-cool.dev/tags/koz/</loc>
-    <lastmod>2026-10-30T08:53:38+02:00</lastmod>
   </url><url>
     <loc>https://kin-design.is-cool.dev/posts/koz-intro/</loc>
     <lastmod>2026-10-30T08:53:38+02:00</lastmod>
@@ -64,13 +70,13 @@
     <loc>https://kin-design.is-cool.dev/categories/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="bg"
-                href="https://kin-design.is-cool.dev/bg/categories/"
+                hreflang="en"
+                href="https://kin-design.is-cool.dev/categories/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="https://kin-design.is-cool.dev/categories/"
+                hreflang="bg"
+                href="https://kin-design.is-cool.dev/bg/categories/"
                 />
   </url>
 </urlset>

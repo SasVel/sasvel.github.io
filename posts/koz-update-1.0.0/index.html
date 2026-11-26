@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>Update 1.0.0 — Internal Logic, External Shine! :: The Kinematic Blog</title>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="From a prototype to an actual game!" />
+<meta name="keywords" content=", " />
+
+  <meta name="robots" content="noodp" />
+
+<link rel="canonical" href="https://kin-design.is-cool.dev/posts/koz-update-1.0.0/" />
+
+
+
+
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/consent-form.min.167a34486d29f90d07ae2c88228a7c7767e85352767254e65284a4ed7531696a.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/fonts.min.26a9a7dbdebaf121b4e301180822e08f298808aa8d493430a3d1da4a2fd46a15.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/game_embed.min.86a9b37afe680fb270b954b0848d6d422affa9e13dd7ff458f65e24d9164a4f6.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/menu.min.5483592b817a9bbfdd17f7b7c0f470c0f566dd6f96e65d82088d9ae2529f6cf6.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/pagination.min.6fa4b51cdad2f584e235fe1a8e3dbe1802d5caf4b0e8ae02c4d70e801a61615f.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/post.min.be088affa7317e7ddcd816367dd84fbb551aae5f2fccc08a843c891226584090.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/share-buttons.min.67fbdf62f2bf26ff595bb2de74dea0e9fa479187033ab4d766c9f8e7c0d95d90.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/shared.min.4f563c088a96d2e289f19a6db3bb2d4558f8ce1796eb195f44f39f19e65bd0bf.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/buttons.min.86f6b4c106b6c6eb690ae5203d36b442c1f66f718ff4e8164fa86cf6c61ad641.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/code.min.c4581949edab7810737609fc5568852bcd908945f14561e366dcd2300a370545.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/footer.min.eb8dfc2c6a7eafa36cd3ba92d63e69e849e2200e0002a228d137f236b09ecd75.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/gist.min.a751e8b0abe1ba8bc53ced52a38b19d8950fe78ca29454ea8c2595cf26aad5c0.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/header.min.75c7eb0e2872d95ff48109c6647d0223a38db52e2561dd87966eb5fc7c6bdac6.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/main.min.5578d4423a570142552dfff5c95f864b96391ad4c14740c07228bba517a4d554.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/syntax.min.a2cc694a9b481f15d41722bffc2cc54eea4c4f74fd9072b0b33253604c22606e.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/terminal.min.e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css">
+
+  
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/terms.min.b81791663c3790e738e571cdbf802312390d30e4b1d8dc9d814a5b5454d0ac11.css">
+
+
+
+
+
+<link rel="stylesheet" href="https://kin-design.is-cool.dev/terminal.css">
+
+
+<link rel="shortcut icon" href="https://kin-design.is-cool.dev/favicon.png">
+<link rel="apple-touch-icon" href="https://kin-design.is-cool.dev/apple-touch-icon.png">
+
+
+<meta name="twitter:card" content="summary" />
+
+
+
+<meta property="og:locale" content="en" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Update 1.0.0 — Internal Logic, External Shine!">
+<meta property="og:description" content="From a prototype to an actual game!" />
+<meta property="og:url" content="https://kin-design.is-cool.dev/posts/koz-update-1.0.0/" />
+<meta property="og:site_name" content="The Kinematic Blog" />
+
+
+  
+  
+
+<meta property="og:image" content="https://kin-design.is-cool.dev/img/koz/koz_update_1.0.0_cover.gif">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+
+
+  <meta property="article:published_time" content="2026-11-26 18:15:56 &#43;0200 EET" />
+
+
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v7.3.1/css/all.css">
+
+
+
+
+
+
+
+
+
+
+    <script defer src="https://analytics.open-domains.com/script.js" data-website-id="83e8353c-eabb-4546-9a5a-f093fe46bac1"></script>
+
+
+</head>
+<body>
+
+
+<div class="container center">
+
+  <header class="header">
+  <div class="header__inner">
+    <div class="header__logo">
+      <a href="/">
+  <div class="logo">
+	<img class="logoImg" src="/favicon.png">
+    The Kinematic Blog
+  </div>
+</a>
+
+    </div>
+    
+      <ul class="menu menu--mobile">
+  <li class="menu__trigger">Menu&nbsp;▾</li>
+  <li>
+    <ul class="menu__dropdown">
+      
+        
+          <li><a href="/">Home</a></li>
+        
+      
+        
+          <li><a href="/tags/game-dev">Game Dev</a></li>
+        
+      
+        
+          <li><a href="/tags/thoughts">Thoughts</a></li>
+        
+      
+        
+          <li><a href="/about">About</a></li>
+        
+      
+      
+    </ul>
+  </li>
+</ul>
+
+    
+    
+  </div>
+  
+    <nav class="navigation-menu">
+  <ul class="navigation-menu__inner menu--desktop">
+    
+      
+        
+          <li><a href="/" >Home</a></li>
+        
+      
+        
+          <li><a href="/tags/game-dev" >Game Dev</a></li>
+        
+      
+        
+          <li><a href="/tags/thoughts" >Thoughts</a></li>
+        
+      
+        
+          <li><a href="/about" >About</a></li>
+        
+      
+      
+    
+  </ul>
+  
+<a class="share-link share-bluesky"
+  onclick="openLink('https:\/\/bsky.app\/profile\/sasvel.itch.io')"
+  target="_blank"
+  rel="noopener"
+  aria-label="Profile on Bluesky">
+  <i class="fa-brands fa-bluesky fa-lg"></i>
+</a>
+
+
+<a class="share-link share-itch-io"
+	onclick="openLink('https:\/\/sasvel.itch.io\/')"
+   target="_blank"
+   rel="noopener"
+   aria-label="Profile on Itch.io">
+  <i class="fa-brands fa-itch-io fa-lg"></i>
+</a>
+
+
+<a class="share-link share-x-twitter"
+	onclick="openLink('https:\/\/x.com\/Kinematic_Des')"
+   target="_blank"
+   rel="noopener"
+   aria-label="Profile on X">
+  <i class="fa-brands fa-x-twitter fa-lg"></i>
+</a>
+
+
+<a class="share-link share-ko-fi"
+	onclick="openLink('https:\/\/ko-fi.com\/sasvel')"
+   target="_blank"
+   rel="noopener"
+   aria-label="Profile on Ko-Fi">
+  <i class="fa-brands fa-ko-fi fa-lg"></i>
+</a>
+
+
+
+<a class="share-link share-mastodon"
+   href="#"
+	onclick="openLink('https:\/\/mastodon.gamedev.place\/@SasVel')"
+   aria-label="Profile on Mastodon">
+  <i class="fa-brands fa-mastodon fa-lg"></i>
+</a>
+
+
+<a class="share-link share-github"
+	onclick="openLink('https:\/\/github.com\/SasVel')"
+   target="_blank"
+   rel="noopener"
+   aria-label="Profile on Github">
+  <i class="fa-brands fa-github fa-lg"></i>
+</a>
+
+<script>
+function openLink(url) {
+  window.open(url, '_blank');
+}
+</script>
+
+</nav>
+
+  
+<ul class="breadcrumbs">
+    
+        <li><a href="/posts/">Posts</a></li>
+        <a>>></a>
+    <li><a href="/posts/koz-update-1.0.0/">Update 1.0.0 — Internal Logic, External Shine!</a></li>
+    
+</ul>
+
+</header>
+
+
+  <div class="content">
+    
+<article class="post">
+  <h1 class="post-title">
+    <a href="https://kin-design.is-cool.dev/posts/koz-update-1.0.0/">Update 1.0.0 — Internal Logic, External Shine!</a>
+  </h1>
+  <div class="post-meta"><time class="post-date">26-11-2026</time><span class="post-reading-time">3 min read (598 words)</span><div class="share-buttons">
+  <a class="big-text">Share: </a>
+  
+  <a class="share-link share-copy"
+    onclick="copyLink('https:\/\/kin-design.is-cool.dev\/posts\/koz-update-1.0.0\/')"
+    target="_blank"
+    rel="noopener"
+    aria-label="Share on Bluesky">
+    <i class="fa-solid fa-share-nodes"></i>
+  </a>
+  
+  <a class="share-link share-bluesky"
+    href="https://bsky.app/intent/compose?text=Update%201.0.0%20%e2%80%94%20Internal%20Logic%2c%20External%20Shine%21 From%20a%20prototype%20to%20an%20actual%20game%21 Read More! %20https%3A%2F%2Fkin-design.is-cool.dev%2Fposts%2Fkoz-update-1.0.0%2F"
+    target="_blank"
+    rel="noopener"
+    aria-label="Share on Bluesky">
+    <i class="fa-brands fa-bluesky fa-lg"></i>
+  </a>
+  
+  <a class="share-link share-x-twitter"
+    href="https://x.com/intent/tweet?text=Update%201.0.0%20%e2%80%94%20Internal%20Logic%2c%20External%20Shine%21 From%20a%20prototype%20to%20an%20actual%20game%21 Read More! %20https%3A%2F%2Fkin-design.is-cool.dev%2Fposts%2Fkoz-update-1.0.0%2F"
+    target="_blank"
+    rel="noopener"
+    aria-label="Share on X">
+    <i class="fa-brands fa-x-twitter fa-lg"></i>
+  </a>
+  
+  <a class="share-link share-mastodon"
+    href="#"
+    onclick="shareToMastodon('Update 1.0.0 — Internal Logic, External Shine!', 'https:\/\/kin-design.is-cool.dev\/posts\/koz-update-1.0.0\/'); return false;"
+    aria-label="Share on Mastodon">
+    <i class="fa-brands fa-mastodon fa-lg"></i>
+  </a>
+  <script>
+  function copyLink(url) {
+    console.log(url)
+    
+    navigator.clipboard.writeText(url);
+
+    
+    alert("Link copied: " + url);
+  }
+
+
+  function shareToMastodon(title, url) {
+    var instance = prompt("Enter your Mastodon server (e.g., mastodon.social):", "mastodon.social");
+    if (!instance) return false;
+    var shareUrl = "https://" + instance + "/share?text=" + encodeURIComponent(title + " " + url);
+    window.open(shareUrl, '_blank');
+  }
+  </script>
+</div>
+
+  </div>
+
+  
+    <span class="post-tags">
+      
+      #<a href="https://kin-design.is-cool.dev/tags/game-dev/">game-dev</a>&nbsp;
+      
+      #<a href="https://kin-design.is-cool.dev/tags/koz/">koz</a>&nbsp;
+      
+      #<a href="https://kin-design.is-cool.dev/tags/update/">update</a>&nbsp;
+      
+    </span>
+  
+  <a href="https://kin-design.is-cool.dev/posts/koz-update-1.0.0/">
+  
+  <img src="https://kin-design.is-cool.dev/img/koz/koz_update_1.0.0_cover.gif"
+    class="post-cover"
+    alt="Update 1.0.0 — Internal Logic, External Shine!"
+    title="Cover Image" />
+</a>
+  
+
+
+  <hr>
+  
+    <div class="table-of-contents">
+      <h2>
+        Table of Contents
+      </h2>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#suits">Suits</a>
+      <ul>
+        <li><a href="#koz-suit">Koz Suit</a></li>
+      </ul>
+    </li>
+    <li><a href="#four-new-action-cards">Four new action cards!</a></li>
+    <li><a href="#quality-of-life-improvements-and-bug-fixes">Quality of life improvements and bug fixes</a>
+      <ul>
+        <li><a href="#improvements">Improvements</a></li>
+        <li><a href="#user-interface">User Interface</a></li>
+        <li><a href="#shaders">Shaders!</a></li>
+        <li><a href="#bug-fixes">Bug fixes</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    </div>
+  <hr>
+  
+
+  <div class="post-content"><div>
+        <p>This update focuses on making the gameplay experience as smooth as possible, but I couldn’t stop myself from adding <em>some</em> new stuff. That’s why you’re here!</p>
+<h2 id="suits">Suits<a href="#suits" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p><img src="/img/koz/koz_suits.png" alt="koz suits"></p>
+<p>Since the game is based on a real card game, I wanted to tie the gameplay to the four card suits. In Bulgarian, “Koz” (Коз) means the trump suit in card games—in other words, the leading suit in the game. Many card games in Bulgaria use this mechanic, including Sixty-Six (one of my all-time favorites) and Belote Coinche.</p>
+<h3 id="koz-suit">Koz Suit<a href="#koz-suit" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p><img src="/img/koz/koz_suit.png" alt="koz suit screen"></p>
+<p>Every room in Koz has a randomly selected “Koz Suit,” which shifts the rules of the game in favor of cards matching that suit. Currently, a card matching the Koz Suit gets a 30% increase to all stats. I’d like to integrate it more deeply into the flow of the game as more content is added. As a first step, you can enjoy the Foretold Conclusion and Shifting Fates cards (more on those below).</p>
+<p><img src="/img/koz/kozzed_card.png" alt="koz suit screen"></p>
+<h2 id="four-new-action-cards">Four new action cards!<a href="#four-new-action-cards" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<ul>
+<li>
+<p><strong>Foretold Conclusion</strong><br>
+Draws cards matching the Koz Suit.</p>
+</li>
+<li>
+<p><strong>Shifting Fates</strong><br>
+Shifts the Koz Suit to the next suit in the sequence:
+<em>Spades → Clubs → Diamonds → Hearts.</em></p>
+</li>
+<li>
+<p><strong>Purify</strong><br>
+Removes two stacks from all status effects.</p>
+</li>
+<li>
+<p><strong>Cleanse</strong><br>
+Clears all status effects.</p>
+</li>
+</ul>
+<h2 id="quality-of-life-improvements-and-bug-fixes">Quality of life improvements and bug fixes<a href="#quality-of-life-improvements-and-bug-fixes" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<h3 id="improvements">Improvements<a href="#improvements" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>All classes now have funky little icons and unique hands to hold their tools. They’ve got way more personality! In the next update, I’d like to add an ability for each class that interacts with the suits in some way. Currently, only the Knight’s ability is implemented, since it’s the most straightforward. The list below is a work in progress and may change before the update:</p>
+<ul>
+<li><strong>Knight:</strong> His ability makes his draws sequential, so he doesn’t shuffle cards after each turn. This lets him order cards to his liking and build reliable combos.</li>
+<li><strong>Rogue:</strong> In contrast, the Rogue could have an ability that repeats the attack phase when attacks are repeated, creating wild, random combos with the extra tempo and cards that combo off the attack phase.</li>
+<li><strong>Mercenary:</strong> The Mercenary could have an ability based on some kind of control mechanic - stunning the enemy if all attacks are blocked, or gaining bonuses when debuffs are applied to enemies.</li>
+</ul>
+<h3 id="user-interface">User Interface<a href="#user-interface" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>The class menu has been reworked to make it easier to read and navigate.</p>
+<p><img src="/img/koz/bandit_class_screen.png" alt="Bandit Class Panel Showcase"></p>
+<p>I’m slowly but surely replacing every asset in the game with a hand-drawn equivalent, since the art direction calls for everything to feel hand-drawn, messy, and natural. UI panels, transitions, and health and block bars are now fully scribbled or use a handmade, tileable texture. The texture reuses the sprite made for the <a href="https://sasvel.itch.io/koz">itch.io page</a>.</p>
+<h3 id="shaders">Shaders!<a href="#shaders" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>A bunch of small shaders have been added here and there to spice up the environment and enemies. Older shaders, like the card-pickup tilt, have also received a few fixes and tweaks. I’ve also added more shadows and outlines to make the scene easier to read.</p>
+<h3 id="bug-fixes">Bug fixes<a href="#bug-fixes" class="hanchor" ariaLabel="Anchor">#</a> </h3>
+<p>There have been many small bug and inconsistency fixes, including (but not limited to):</p>
+<ul>
+<li>Drawing, sorting, and activating cards</li>
+<li>More interactive card animations</li>
+<li>A dedicated scene switcher for smoother transitions</li>
+<li>Fixed logic for choosing and replacing actions and tools</li>
+<li>Fixes to effect activation</li>
+<li>Reworked event flow so events always wait for one another</li>
+<li>And much more that I can’t remember. I try to separate and list all the changes I make, but some still fall through the cracks.</li>
+</ul>
+<p>And that&rsquo;s that! Go <a href="https://sasvel.itch.io/koz">play the game</a> and tell me what you think!
+Also would be greatly appreciated to <a href="https://sasvel.itch.io/koz/rate">Rate &amp; Review</a>!</p>
+<blockquote>
+<p><a href="/posts/koz-intro/">Read more about koz development!</a></p>
+</blockquote>
+
+      </div></div>
+
+  
+    
+<div class="pagination">
+  <div class="centered"><div class="share-buttons">
+  <a class="big-text">Share: </a>
+  
+  <a class="share-link share-copy"
+    onclick="copyLink('https:\/\/kin-design.is-cool.dev\/posts\/koz-update-1.0.0\/')"
+    target="_blank"
+    rel="noopener"
+    aria-label="Share on Bluesky">
+    <i class="fa-solid fa-share-nodes"></i>
+  </a>
+  
+  <a class="share-link share-bluesky"
+    href="https://bsky.app/intent/compose?text=Update%201.0.0%20%e2%80%94%20Internal%20Logic%2c%20External%20Shine%21 From%20a%20prototype%20to%20an%20actual%20game%21 Read More! %20https%3A%2F%2Fkin-design.is-cool.dev%2Fposts%2Fkoz-update-1.0.0%2F"
+    target="_blank"
+    rel="noopener"
+    aria-label="Share on Bluesky">
+    <i class="fa-brands fa-bluesky fa-lg"></i>
+  </a>
+  
+  <a class="share-link share-x-twitter"
+    href="https://x.com/intent/tweet?text=Update%201.0.0%20%e2%80%94%20Internal%20Logic%2c%20External%20Shine%21 From%20a%20prototype%20to%20an%20actual%20game%21 Read More! %20https%3A%2F%2Fkin-design.is-cool.dev%2Fposts%2Fkoz-update-1.0.0%2F"
+    target="_blank"
+    rel="noopener"
+    aria-label="Share on X">
+    <i class="fa-brands fa-x-twitter fa-lg"></i>
+  </a>
+  
+  <a class="share-link share-mastodon"
+    href="#"
+    onclick="shareToMastodon('Update 1.0.0 — Internal Logic, External Shine!', 'https:\/\/kin-design.is-cool.dev\/posts\/koz-update-1.0.0\/'); return false;"
+    aria-label="Share on Mastodon">
+    <i class="fa-brands fa-mastodon fa-lg"></i>
+  </a>
+  <script>
+  function copyLink(url) {
+    console.log(url)
+    
+    navigator.clipboard.writeText(url);
+
+    
+    alert("Link copied: " + url);
+  }
+
+
+  function shareToMastodon(title, url) {
+    var instance = prompt("Enter your Mastodon server (e.g., mastodon.social):", "mastodon.social");
+    if (!instance) return false;
+    var shareUrl = "https://" + instance + "/share?text=" + encodeURIComponent(title + " " + url);
+    window.open(shareUrl, '_blank');
+  }
+  </script>
+</div>
+</div>
+  <div class="pagination__title">
+    <span class="pagination__title-h">Read other posts</span>
+    <hr />
+  </div>
+  <div class="pagination__buttons">
+    
+    
+    
+      <a href="https://kin-design.is-cool.dev/posts/cartographer-of-your-path-article/" class="button inline next">
+         [<span class="button__text">Be the cartographer of your own path</span>] &gt;
+      </a>
+    
+  </div>
+</div>
+
+
+  
+
+  
+    
+
+  
+</article>
+
+  </div>
+
+  
+    <footer class="footer">
+  <div class="footer__inner">
+      <div class="copyright">
+        <span>Created by Sas</span>
+        <span>:: © 2026 Powered by <a href="https://gohugo.io">Hugo</a></span>
+      	<span>&nbsp;::&nbsp;<a href="https://github.com/panr/hugo-theme-terminal" target="_blank">Theme</a> made by <a href="https://github.com/panr" target="_blank">panr</a></span>
+      </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<script type="text/javascript" src="/bundle.min.js"></script>
+
+
+
+
+  
+</div>
+
+  <style>
+</style>
+<div id="consent-notice"><span>We would like to use <a class="manage-consent" href="#manage-consent">third party code</a> to improve the functionality of this website.</span><button class="btn manage-consent">Manage preferences</button><button class="btn deny-consent">Deny</button><button class="btn approve-consent">Allow</button></div>
+<div id="consent-overlay">
+    <div>
+        
+            <div>
+                <input type="checkbox" id="item0" value="1" name="item0"  />
+                <label for="item0">
+                    <h3>Open Domains Anaytics</h3>
+                    <p>This code gives us insight into the number of people that visit our website and where they are from.</p>
+                </label>
+            </div>
+        
+        <div>
+            <button id="save-consent" class="btn save-consent" data-consentvalue="0">Save preferences</button>
+            <button class="btn approve-consent">Allow all</button>
+        </div>
+    </div>
+</div>
+<script>
+
+    const scripts = [];
+    scripts[ 0 ] = "/js/https:\/\/analytics.open-domains.com\/script.js";
+
+    function createCookie(name,value,days) {
+        var expires = "";
+        if (days) {
+            var date = new Date();
+            date.setTime(date.getTime() + (days*24*60*60*1000));
+            expires = "; expires=" + date.toUTCString();
+        }
+        document.cookie = name + "=" + value + expires + "; path=/";
+    }
+    function readCookie(name) {
+        var nameEQ = name + "=";
+        var ca = document.cookie.split(';');
+        for(var i=0;i < ca.length;i++) {
+            var c = ca[i];
+            while (c.charAt(0)==' ') c = c.substring(1,c.length);
+            if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+        }
+        return null;
+    }
+    function eraseCookie(name) {
+        createCookie(name,"",-1);
+    }
+    function denyAllConsentScripts() {
+        var consentValue = "";
+        scripts.forEach(function(){
+            consentValue = consentValue + "0";
+        });
+        acceptSomeConsentScripts(consentValue);
+    }
+    function acceptAllConsentScripts() {
+        var consentValue = "";
+        scripts.forEach(function(){
+            consentValue = consentValue + "1";
+        });
+        acceptSomeConsentScripts(consentValue);
+    }
+    function acceptSomeConsentScripts(consentValue) {
+        setConsentInputs(consentValue);
+        createCookie('consent-settings',consentValue,31);
+        document.getElementById('consent-notice').style.display = 'none';
+        document.getElementById('consent-overlay').classList.remove('active');
+        loadConsentScripts(consentValue);
+    }
+    function loadConsentScripts(consentValue) {
+        scripts.forEach(function(value,key){
+            
+            if(consentValue[key]=="1") {
+                var s = document.createElement('script');
+                s.type = 'text/javascript';
+                s.src = value;
+                document.body.appendChild(s);
+            }
+        });
+    }
+    function setConsentInputs(consentValue) {
+        var elements = document.querySelectorAll('#consent-overlay input:not([disabled])');
+        elements.forEach(function(el,index) {
+            if(consentValue[index]=="1") el.checked = true;
+            else el.checked = false;
+        });
+    }
+    function setConsentValue() {
+        var elements = document.querySelectorAll('#consent-overlay input:not([disabled])');
+        var consentValue = "";
+        elements.forEach(function(el) {
+            if(el.checked) consentValue = consentValue + "1";
+            else consentValue = consentValue + "0";
+        });
+        document.getElementById("save-consent").dataset.consentvalue = consentValue;
+    }
+
+    var elements = document.querySelectorAll('#consent-overlay input:not([disabled])');
+    elements.forEach(function(el) {
+        el.checked = false;
+    });
+
+    if(readCookie('consent-settings')) {
+        var consentValue = readCookie('consent-settings').toString();
+        
+        setConsentInputs(consentValue);
+        loadConsentScripts(consentValue);
+    } else {
+        document.getElementById('consent-notice').style.display = 'block';
+    }
+    var elements = document.querySelectorAll('.manage-consent');
+    elements.forEach(function(el) {
+        el.addEventListener("click",function() {
+            document.getElementById('consent-overlay').classList.toggle('active');
+        });
+    });
+    var elements = document.querySelectorAll('.deny-consent');
+    elements.forEach(function(el) {
+        el.addEventListener("click",function() {
+            denyAllConsentScripts();
+        });
+    });
+    var elements = document.querySelectorAll('.approve-consent');
+    elements.forEach(function(el) {
+        el.addEventListener("click",function() {
+            acceptAllConsentScripts();
+        });
+    });
+    document.getElementById("save-consent").addEventListener("click",function() {
+        setConsentValue();
+        acceptSomeConsentScripts(this.dataset.consentvalue);
+    });
+    document.getElementById("consent-overlay").addEventListener("click",function(e) {
+        if (!document.querySelector("#consent-overlay > div").contains(e.target)){
+            this.classList.toggle('active');
+        }
+    });
+</script>
+
+
+    
+
+</body>
+</html>
