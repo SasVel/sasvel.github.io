@@ -42,7 +42,7 @@
   <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/share-buttons.min.67fbdf62f2bf26ff595bb2de74dea0e9fa479187033ab4d766c9f8e7c0d95d90.css">
 
   
-  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/shared.min.4f563c088a96d2e289f19a6db3bb2d4558f8ce1796eb195f44f39f19e65bd0bf.css">
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/shared.min.414c92208d019154a5987e44513d7659fb3dd82fc94ffd45331af4b6ed794b44.css">
 
   
   <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/buttons.min.86f6b4c106b6c6eb690ae5203d36b442c1f66f718ff4e8164fa86cf6c61ad641.css">
@@ -275,8 +275,6 @@ function openLink(url) {
     
 
 <hr>
-
-
 <div class="centered">
     <h3 class="centered">Cool sites to check out!<h3>
 
@@ -303,6 +301,27 @@ function openLink(url) {
 
 </div>
 
+
+
+
+
+
+
+    <a class="centered" href="/posts/koz-update-1.0.0/" data-pages="[&#34;/posts/koz-update-1.0.0/&#34;,&#34;/posts/cartographer-of-your-path-article/&#34;,&#34;/posts/koz-intro/&#34;,&#34;/posts/your-great-work-article/&#34;,&#34;/posts/the-value-of-rnd-article/&#34;,&#34;/posts/code-photograher-article/&#34;]" onclick="return lucky(this)"><h3>I'm Feeling Lucky!</h3></a>
+
+
+<script>
+function lucky(el) {
+    var pages = JSON.parse(el.dataset.pages);
+    if (!pages.length) return false;
+    var idx = Math.floor(Math.random() * pages.length)
+    var url = pages[idx];
+    console.log(url);
+    window.location.href = url;
+    return false;
+}
+</script>
+
 <footer class="footer">
   <div class="footer__inner">
       <div class="copyright">
@@ -322,7 +341,7 @@ function openLink(url) {
 
   
 </div>
-
+  <button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-square-caret-up" aria-hidden="true"></i></button>
   <style>
 </style>
 <div id="consent-notice"><span>We would like to use <a class="manage-consent" href="#manage-consent">third party code</a> to improve the functionality of this website.</span><button class="btn manage-consent">Manage preferences</button><button class="btn deny-consent">Deny</button><button class="btn approve-consent">Allow</button></div>
