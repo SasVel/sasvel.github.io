@@ -12,16 +12,9 @@
 			<copyright>Created by Sas</copyright>
 		
 		
-			<lastBuildDate>Thu, 26 Nov 2026 18:15:56 +0200</lastBuildDate>
+			<lastBuildDate>Fri, 30 Oct 2026 08:53:38 +0200</lastBuildDate>
 		
 			<atom:link href="https://kin-design.is-cool.dev/tags/game-dev/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Update 1.0.0 — Internal Logic, External Shine!</title>
-				<link>https://kin-design.is-cool.dev/posts/koz-update-1.0.0/</link>
-				<pubDate>Thu, 26 Nov 2026 18:15:56 +0200</pubDate>
-				<guid>https://kin-design.is-cool.dev/posts/koz-update-1.0.0/</guid>
-				<description>&lt;p&gt;This update focuses on making the gameplay experience as smooth as possible, but I couldn’t stop myself from adding &lt;em&gt;some&lt;/em&gt; new stuff. That’s why you’re here!&lt;/p&gt;&#xA;&lt;h2 id=&#34;suits&#34;&gt;Suits&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://kin-design.is-cool.dev/img/koz/koz_suits.png&#34; alt=&#34;koz suits&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Since the game is based on a real card game, I wanted to tie the gameplay to the four card suits. In Bulgarian, “Koz” (Коз) means the trump suit in card games—in other words, the leading suit in the game. Many card games in Bulgaria use this mechanic, including Sixty-Six (one of my all-time favorites) and Belote Coinche.&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>This is Koz!</title>
 				<link>https://kin-design.is-cool.dev/posts/koz-intro/</link>
