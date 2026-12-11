@@ -5,8 +5,7 @@
   <channel>
     <title>Posts on The Kinematic Blog</title>
     <link>https://kin-design.is-cool.dev/posts/</link>
-    <description>Recent content in Posts on The Kinematic Blog</description>
-    <generator>Hugo</generator>
+    <description>Fresh stuff from The Kinematic Blog</description>
     <language>en</language><copyright>Created by SasVel :: Kinematic Design</copyright>
     <atom:link href="https://kin-design.is-cool.dev/posts/index.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Thu, 26 Nov 2026 18:15:56 +0200</lastBuildDate>
