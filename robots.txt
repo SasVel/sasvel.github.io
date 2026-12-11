@@ -45,6 +45,25 @@ User-agent: Timpibot
 User-agent: VelenPublicWebCrawler
 User-agent: Webzio-Extended
 User-agent: YouBot
+Disallow: /bg/categories/
+Disallow: /bg/tags/
+Disallow: /bg/
+Disallow: /tags/game-dev/
+Disallow: /tags/koz/
+Disallow: /posts/
+Disallow: /tags/
+Disallow: /tags/update/
+Disallow: /posts/koz-update-1.0.0/
 Disallow: /
+Disallow: /tags/article/
+Disallow: /posts/cartographer-of-your-path-article/
+Disallow: /tags/thoughts/
+Disallow: /posts/koz-intro/
+Disallow: /posts/your-great-work-article/
+Disallow: /posts/the-value-of-rnd-article/
+Disallow: /posts/code-photograher-article/
+Disallow: /about/
+Disallow: /categories/
+
 
 Content-Signal: ai-train=no, search=yes, ai-input=no
