@@ -116,7 +116,10 @@ a.big-text {
 @media (max-width: 684px) {
   a.share-github,a.share-mastodon
   {
-    visibility: hidden;
+    display: none;
+  }
+  .navigation-menu {
+    flex-wrap: wrap;
   }
   .logo {
     width: auto;
