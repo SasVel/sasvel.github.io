@@ -53,7 +53,7 @@ Disallow: /tags/koz/
 Disallow: /posts/
 Disallow: /tags/
 Disallow: /tags/update/
-Disallow: /posts/koz-update-1.0.0/
+Disallow: /posts/koz-update-1-0-0/
 Disallow: /
 Disallow: /tags/article/
 Disallow: /posts/cartographer-of-your-path-article/
