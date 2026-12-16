@@ -39,6 +39,9 @@
   <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/header.min.181c6f023ba0742071fc2e6fc091cddddfc9566ce6e1e03be4684900b2cb74d6.css">
 
   
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/lightbox.min.b214c73d98b26de636babaea24d2779056860116c7054c5cc01ef398cbf51238.css">
+
+  
   <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/main.min.7f92466b2b8fe636bbbe10fadb604b24dea4fea8bd98c6aad4cb35f589e3396a.css">
 
   
@@ -48,7 +51,7 @@
   <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/pagination.min.6fa4b51cdad2f584e235fe1a8e3dbe1802d5caf4b0e8ae02c4d70e801a61615f.css">
 
   
-  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/post.min.9b727cdc1783f44ce3470a739e36a2a74363a7f2efbfd9d39098353a3c27cdd5.css">
+  <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/post.min.cae17eac8551f10691d05f2e71f359535bca37f9be47433c6a3679b1465bd3b4.css">
 
   
   <link rel="stylesheet" href="https://kin-design.is-cool.dev/css/share-buttons.min.210b01afe613b14513242c6516d33fd86dd3e4cb5e5b15f2abc4581b880bd03a.css">
@@ -397,11 +400,27 @@ I wanted to make something like a visual representation of what is going on in m
 <h2 id="what-is-scoundrel">What is <a href="http://www.stfj.net/art/2011/Scoundrel.pdf">Scoundrel</a>?<a href="#what-is-scoundrel" class="hanchor" ariaLabel="Anchor">#</a> </h2>
 <p>Scoundrel is a <em>single player roguelike card game</em> by Zach Gage and Kurt Bieg.
 You can have an awesome roguelike experience by yourself with a deck of cards and a counter.
-<img src="/img/koz/rs_scoundrel_cover.jpg" alt="Ripple Shuffle &amp; Roll’s cover for his tutorial on Scoundrel">
+
+<figure>
+   <a href="#c117d43003d8feb49138ff8932385d20-lightbox">
+      <img src="/img/koz/rs_scoundrel_cover.jpg"/> 
+   </a>
+</figure>
+<a href="#_" class="lightbox" id="c117d43003d8feb49138ff8932385d20-lightbox">
+   <img src="/img/koz/rs_scoundrel_cover.jpg" alt="">
+</a>
 <em><a href="https://youtu.be/7fP-QLtWQZs?si=6TzTVj6jkvMDWEln">Ripple Shuffle &amp; Roll&rsquo;s tutorial</a></em></p>
 <p>I was absolutely fascinated how addicting a stupid game like Scoundrel can be. So Koz is my own little spiritual successor of that gem of a game.</p>
 <p>It&rsquo;s inspired from other digital roguelike card games like Slay the Spire and Inscription. I wanted the artstyle to be symbolic of the feeling of randomness playing Scoundrel - bashed together with not much thought, but working so well nontheless.</p>
-<p><img src="/img/koz/koz_assets_physical.jpg" alt="Koz assets irl"></p>
+
+<figure>
+   <a href="#014ea7ae883612495ebcd62b35aa10ba-lightbox">
+      <img src="/img/koz/koz_assets_physical.jpg"/> 
+   </a>
+</figure>
+<a href="#_" class="lightbox" id="014ea7ae883612495ebcd62b35aa10ba-lightbox">
+   <img src="/img/koz/koz_assets_physical.jpg" alt="">
+</a>
 <p>I also had an urge to challenge myself to draw everything physically, since Scoundrel is very much a real life card game.</p>
 <p>I timed drawing every sprite, with small sprites having a 2 min limit and big ones 5 min. The backgrounds had no time limit, but I tried to fit in 2 hours. One shot, whatever happens happens. After drawing I cut out every sprite and photo scanned them with my phone and arranged/cleaned them up digitally. It was such a blast! I&rsquo;m not very good at drawing, so having no constraints and forcing myself to think on my feet made me jump out of that analysis paralysis I get with an empty sheet. No time to overthink.</p>
 <h2 id="python-is-easyright">Python is easy&hellip;right?<a href="#python-is-easyright" class="hanchor" ariaLabel="Anchor">#</a> </h2>
@@ -419,17 +438,41 @@ But&hellip;how hard could it be to develop some systems I already know in python
 <li>Entity Component System for the cards themselves</li>
 <li>Color palette controlled by a JSON</li>
 </ul>
-<p><img src="/img/koz/koz_pygame_screen.png" alt="Koz Pygame screenshot"></p>
+
+<figure>
+   <a href="#0735cee98303f62e86a491c9fa9733a7-lightbox">
+      <img src="/img/koz/koz_pygame_screen.png"/> 
+   </a>
+</figure>
+<a href="#_" class="lightbox" id="0735cee98303f62e86a491c9fa9733a7-lightbox">
+   <img src="/img/koz/koz_pygame_screen.png" alt="">
+</a>
 <p>This was while battling the hidden pitfalls of python, such as a dependency hell that was only resolved by initialising every part of the game on startup.
 Ruining the whole point of having dependancies, all game objects reserve memory immediately after initialisation.
 But at least it worked, and that is a sacrifice I was willing to make. The game is small enough to not be a RAM hog, even with my shitty solution.</p>
-<p><img src="/img/koz/pygame_ce_tiny.jpg" alt="Pygame CE logo"> <em>Also finding <a href="https://pyga.me/docs/index.html">Pygame CE</a> was a game changer, it has a ton of little improvements, as well as having slightly better documentation.</em></p>
+<p>
+<figure>
+   <a href="#54c5f25d295bc3298972178852b4e89e-lightbox">
+      <img src="/img/koz/pygame_ce_tiny.jpg"/> 
+   </a>
+</figure>
+<a href="#_" class="lightbox" id="54c5f25d295bc3298972178852b4e89e-lightbox">
+   <img src="/img/koz/pygame_ce_tiny.jpg" alt="">
+</a> <em>Also finding <a href="https://pyga.me/docs/index.html">Pygame CE</a> was a game changer, it has a ton of little improvements, as well as having slightly better documentation.</em></p>
 <p>This is <a href="https://github.com/SasVel/Koz-Pygame.git">the original repo</a> for the project if you want to enjoy some <em>badly written code</em>.</p>
 <p>It was a fun project that made me a better developer, no doubt about that. The ECS system from scratch made me sweat. Coding without an engine felt like making a whole new world out of nothing, it was incredibly freeing, yet very scary. You can&rsquo;t really blame anybody or any feature, when all features are made by you. <strong>All decisions fall on your shoulders alone.</strong></p>
 <p>The game worked at the end and I was a happy bugger. But I was not yet satisfied, I didn&rsquo;t manage to make shaders work, good particle effects would also take forever. So I made my first game rewrite - from Pygame to Godot!</p>
 <h2 id="koz-in-godot">Koz in Godot<a href="#koz-in-godot" class="hanchor" ariaLabel="Anchor">#</a> </h2>
 <p>I&rsquo;ve been working on and off with the engine for years and have a solid grasp of it and I was sure the node based workflow would help with recreating the Entity Component System and that Godot already has nice shader support. So thus - my first re-write!</p>
-<p><img src="/img/koz/koz_godot_screen.png" alt="Koz Pygame screenshot"></p>
+
+<figure>
+   <a href="#7c0d9e3fe388285fb50e98508815557e-lightbox">
+      <img src="/img/koz/koz_godot_screen.png"/> 
+   </a>
+</figure>
+<a href="#_" class="lightbox" id="7c0d9e3fe388285fb50e98508815557e-lightbox">
+   <img src="/img/koz/koz_godot_screen.png" alt="">
+</a>
 <p>It was a good brain exercise to build the same game but with totally different tools. I already knew the games systems, how I want them to look, interact and work. That let me use the toolset in front of me a lot better and faster. The same game I have maticiliously built in Pygame was fully built for around a month.</p>
 <blockquote>
 <p><a href="/posts/the-value-of-rnd-article/">More for the re-write</a></p>
